@@ -49,6 +49,10 @@ To generate the plots of the participants' experimental results:
 python3 plot_wps.py
 ```
 
+## Use of AI 
+
+The analysis scripts were mostly genereted using openai "chatgpt" but were checked attentivly and are scientificaly valid
+
 ## Reproducibility
 
 The provided datasets and scripts allow readers to reproduce the quantitative analysis presented in the project documentation.
