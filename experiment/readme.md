@@ -51,7 +51,7 @@ python3 plot_wps.py
 
 ## Use of AI 
 
-The analysis scripts were mostly genereted using openai "chatgpt" but were checked attentivly and are scientificaly valid
+The analysis scripts were mostly genereted using openai "chatgpt" but were checked attentivly and are scientificaly valid.
 
 ## Reproducibility
 
